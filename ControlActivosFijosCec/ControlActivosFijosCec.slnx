@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="../../NuevoProyectoNetcore10/WindowsForms/CoiWindows/net10/App/Models/Models.csproj" />
+  <Project Path="../../NuevoProyectoNetcore10/WindowsForms/CoiWindows/net10/App/Services/Services.csproj" />
+  <Project Path="../../NuevoProyectoNetcore10/WindowsForms/CoiWindows/net10/App/Tools/Tools.csproj" />
+  <Project Path="../../NuevoProyectoNetcore10/WindowsForms/CoiWindows/net10/App/UserControls/UserControls.csproj" />
+  <Project Path="ControlActivosFijosCec.csproj" />
+</Solution>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>document</title>
+    <style>
+        table.border {
+            border-collapse: collapse;
+        }
+
+            table.border th {
+                padding: 5px;
+                border: 1px solid black;
+            }
+
+            table.border td {
+                padding: 5px;
+                border: 1px solid black;
+            }
+
+        #contenidoTabla {
+            font-size: small !important;
+        }
+
+        tbody td {
+            font-size: xx-small !important;
+        }
+
+        tbody thead {
+            font-size: xx-small !important;
+        }
+    </style>
+</head>
+<body>
+    <table style="width:100%">
+        <tr>
+            <td style="width:20%"></td>
+            <td style="width:50%" align="center" valign="top">
+                <table>
+                    <tr><td align="center"><h4 style="margin:0px">@pEmpresa</h4></td></tr>
+                    <tr><td align="center">Sucursal: @pSucursal</td></tr>
+                </table>
+            </td>
+            <td style="width:30%">
+                <table style="width:100%">
+                    <tr><td align="left" !important><h4 style="margin:0px">@pNroFactura</h4></td></tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td style="width:20%"></td>
+            <td style="width:80%">
+                <table style="width:100%">
+                    <tr>
+                        <td align="center"><h4 style="margin:0px">NOTA DE REMISIÓN</h4></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3">
+                <table style="width:100%" id="contenidoTabla">
+                    <tr>
+                        <td style="width:10%">Fecha:</td>
+                        <td style="width:65%">@pFecha</td>
+                        <td style="width:10%">Nit: </td>
+                        <td style="width:15%">@pNitCliente</td>
+                    </tr>
+                </table>
+                <table style="width:100%" id="contenidoTabla">
+                    <tr>
+                        <td style="width:10%">Cliente:</td>
+                        <td style="width:60%">@pRazonSocial</td>
+                        <td style="width:15%">Cod. Cliente:</td>
+                        <td style="width:15%">@pCodigoCliente</td>
+                    </tr>
+                </table>
+            </td>
+            <td></td>
+        </tr>
+
+        <tr><td colspan="3" height="20"></td></tr>
+
+        <tr>
+            <td colspan="3">
+                <table class="border" style="width:100%;" id="contenidoTabla">
+                    <thead>
+                        <tr style="background-color:#D8D8D8" font-size="xs">
+                            <th style="width:7%">Codigo</th>
+                            <th style="width:84%">Descripcion</th>
+                            <th style="width:9%">Cantidad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @pFilas
+
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="width:50%">
+                <table style="width:100%" id="contenidoTabla">
+                    <tr><td height="30"></td></tr>
+                    <tr>
+                        <td><h5 style="margin:0px"></h5></td>
+                    </tr>
+                </table>
+                <table style="width:100%" id="contenidoTabla">
+                    <tr style="margin:0px"><td height="30"></td></tr>
+                    <tr style="margin:0px">
+                        <td align="center">_________________________</td>                     
+                    </tr>
+                    <tr style="margin:0px">
+                        <td align="center">@pRazonSocial</td>
+                    </tr>
+                    <tr style="margin:0px">
+                        <td align="center">Recibi Conforme</td>
+                    </tr>
+                </table>
+            </td>
+            <td colspan="1" style="width:50%">
+                <table style="width:100%" id="contenidoTabla">
+                    <tr style="margin:0px"><td height="30"></td></tr>
+                    <tr style="margin:0px">
+                        <td align="center">_________________________</td>
+                    </tr>
+                    <tr style="margin:0px">
+                        <td align="center">Entregue Conforme</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

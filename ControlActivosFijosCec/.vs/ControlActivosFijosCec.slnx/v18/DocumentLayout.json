@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\repositorys\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:repositorys\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\formularios\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\principal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\principal.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\utils\\funcionesimpresionpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:utils\\funcionesimpresionpos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\formloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\formloading.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\formsubmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\formsubmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|e:\\proyectoscoi\\proyectocontrolactivosfijos\\controlactivosfijoscec\\formularios\\formbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\formbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\formularios\\formbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\formbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E7FFA53-06B0-98FC-B0AF-27A6F5265F39}|..\\..\\NuevoProyectoNetcore10\\WindowsForms\\CoiWindows\\net10\\App\\Services\\Services.csproj|e:\\proyectoscoi\\nuevoproyectonetcore10\\windowsforms\\coiwindows\\net10\\app\\services\\clientewebapiasync.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{75AD68FB-2B06-E01D-1797-17A38A7FC616}|ControlActivosFijosCec.csproj|solutionrelative:formularios\\frmlogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 596,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Repositorys\\Repository.cs",
+              "RelativeDocumentMoniker": "Repositorys\\Repository.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Repositorys\\Repository.cs*",
+              "RelativeToolTip": "Repositorys\\Repository.cs*",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwDAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-19T23:23:31.809Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Principal.Designer.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.Designer.cs",
+              "RelativeDocumentMoniker": "Formularios\\Principal.Designer.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.Designer.cs",
+              "RelativeToolTip": "Formularios\\Principal.Designer.cs",
+              "ViewState": "AgIAAMkBAAAAAAAAAAAtwNsBAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-21T00:10:53.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Principal.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.cs",
+              "RelativeDocumentMoniker": "Formularios\\Principal.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\Principal.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:28:12.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FuncionesImpresionPos.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Utils\\FuncionesImpresionPos.cs",
+              "RelativeDocumentMoniker": "Utils\\FuncionesImpresionPos.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Utils\\FuncionesImpresionPos.cs",
+              "RelativeToolTip": "Utils\\FuncionesImpresionPos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T21:04:13.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Principal.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.cs",
+              "RelativeDocumentMoniker": "Formularios\\Principal.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\Principal.cs",
+              "RelativeToolTip": "Formularios\\Principal.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAYwKcAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:11:45.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FormLoading.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormLoading.cs",
+              "RelativeDocumentMoniker": "Formularios\\FormLoading.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormLoading.cs",
+              "RelativeToolTip": "Formularios\\FormLoading.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA8AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T20:59:20.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FormSubMenu.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormSubMenu.cs",
+              "RelativeDocumentMoniker": "Formularios\\FormSubMenu.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormSubMenu.cs",
+              "RelativeToolTip": "Formularios\\FormSubMenu.cs",
+              "ViewState": "AgIAALIAAAAAAAAAAAAlwMMAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:59:48.249Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormBase.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormBase.cs",
+              "RelativeDocumentMoniker": "Formularios\\FormBase.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormBase.cs",
+              "RelativeToolTip": "Formularios\\FormBase.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAwC4AAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:53:46.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FormBase.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormBase.cs",
+              "RelativeDocumentMoniker": "Formularios\\FormBase.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FormBase.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FormBase.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T19:53:42.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClienteWebApiAsync.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\NuevoProyectoNetcore10\\WindowsForms\\CoiWindows\\net10\\App\\Services\\ClienteWebApiAsync.cs",
+              "RelativeDocumentMoniker": "..\\..\\NuevoProyectoNetcore10\\WindowsForms\\CoiWindows\\net10\\App\\Services\\ClienteWebApiAsync.cs",
+              "ToolTip": "E:\\ProyectosCoi\\NuevoProyectoNetcore10\\WindowsForms\\CoiWindows\\net10\\App\\Services\\ClienteWebApiAsync.cs",
+              "RelativeToolTip": "..\\..\\NuevoProyectoNetcore10\\WindowsForms\\CoiWindows\\net10\\App\\Services\\ClienteWebApiAsync.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAJEGAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T22:40:28.795Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmLogin.cs [Dise\u00F1o]",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmLogin.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FrmLogin.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Formularios\\FrmLogin.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T21:36:12.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmLogin.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FrmLogin.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmLogin.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Formularios\\FrmLogin.cs",
+              "RelativeToolTip": "Formularios\\FrmLogin.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwBsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T21:35:01.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\ProyectosCoi\\ProyectoControlActivosFijos\\ControlActivosFijosCec\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAcwEgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-16T20:46:57.963Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 208,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

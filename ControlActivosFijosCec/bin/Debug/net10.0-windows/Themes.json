@@ -1,0 +1,62 @@
+{
+  "Azul": {
+    "BackColor": {
+      "colorR": 0,
+      "colorG": 55,
+      "colorB": 82
+    },
+    "ForeColor": {
+      "colorR": 0,
+      "colorG": 55,
+      "colorB": 82
+    }
+  },
+  "Rojo": {
+    "BackColor": {
+      "colorR": 197,
+      "colorG": 29,
+      "colorB": 52
+    },
+    "ForeColor": {
+      "colorR": 197,
+      "colorG": 29,
+      "colorB": 52
+    }
+  },
+  "Verde": {
+    "BackColor": {
+      "colorR": 44,
+      "colorG": 85,
+      "colorB": 69
+    },
+    "ForeColor": {
+      "colorR": 44,
+      "colorG": 85,
+      "colorB": 69
+    }
+  },
+  "Naranja": {
+    "BackColor": {
+      "colorR": 255,
+      "colorG": 127,
+      "colorB": 80
+    },
+    "ForeColor": {
+      "colorR": 255,
+      "colorG": 127,
+      "colorB": 80
+    }
+  },
+  "Violeta": {
+    "BackColor": {
+      "colorR": 38,
+      "colorG": 34,
+      "colorB": 64
+    },
+    "ForeColor": {
+      "colorR": 38,
+      "colorG": 34,
+      "colorB": 64
+    }
+  }
+}
